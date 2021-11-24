@@ -1,5 +1,5 @@
 Here you can find some useful terminal commands while using SLURM!
-## Connect with SLURM
+### Connect with SLURM
 Make sure the University VPN is turned on!
 
 `ssh USERNAME@hpc1.rz.uos.de`
@@ -13,7 +13,7 @@ Make sure the University VPN is turned on!
 
 ## Configuration
 Do this before you execute a job with `sbatch JOB.sh`!
-## SLURM with Librosa
+### SLURM with Librosa
 
 
 `source ~/.bashrc`
@@ -22,5 +22,5 @@ Do this before you execute a job with `sbatch JOB.sh`!
 
 `conda activate CONDA_ENV`
 
-## Folder structure
+### Folder structure
 Make sure your data is stored under the path `~/data` 
