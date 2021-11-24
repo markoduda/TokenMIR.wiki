@@ -23,4 +23,11 @@ Do this before you execute a job with `sbatch JOB.sh`!
 `conda activate CONDA_ENV`
 
 ### Folder structure
-Make sure your data is stored under the path `~/data`  
+Make sure your data is stored under the path `~/data`
+
+## Logging
+Copy the `tb_log` folder to your local machine with
+
+`scp -r USERNAME@hpc1.rz.uos.de:PATH_TO_TOKEN_MIR_REPO/tb_log ~/.`
+
+Create a Jupyter Notebook on your local machine with [Tensorboard](https://www.tensorflow.org/tensorboard/get_started) to look at 'tb_log'
