@@ -23,4 +23,4 @@ Do this before you execute a job with `sbatch JOB.sh`!
 `conda activate CONDA_ENV`
 
 ### Folder structure
-Make sure your data is stored under the path `~/data` 
+Make sure your data is stored under the path `~/data`  
