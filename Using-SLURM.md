@@ -5,7 +5,7 @@ Make sure the University VPN is turned on!
 `ssh USERNAME@hpc1.rz.uos.de`
 
 
-### SLURM with Librosa
+## SLURM with Librosa
 Do this before you execute a job with `sbatch`!
 
 `source ~/.bashrc`
