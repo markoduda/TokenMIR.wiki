@@ -25,6 +25,11 @@ Do this before you execute a job with `sbatch JOB.sh`!
 ### Folder structure
 Make sure your data is stored under the path `~/data`
 
+### Backbone
+When you want to finetune a pretrained model, make sure 
+to copy the model to the correct path before:
+cp SOURCE ~/backbone/backbone.ckpt
+
 ## Logging
 Copy the `tb_log` folder to your local machine with
 
